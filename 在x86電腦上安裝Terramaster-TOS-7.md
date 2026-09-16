@@ -6,7 +6,7 @@
 2. 請確認你的DIY 電腦可以並已經連接 SATA 或 NVMe 介面硬碟（SATA 相容性最佳）。 不過我在 M.2  NVMe 介面硬碟上安裝也沒有問題。
 3. 引導用的 USB drive [U 盤] （建議 8GB - 16GB）我自己實測2GB的也可以。
 4. 到這個網址 (https://forum.terra-master.com/en/viewtopic.php?t=6433&utm_source=chatgpt.com) 下載 相關的 TOS 引導鏡像（TOS Loader .img） 到你電腦上。因為我們這次的安裝 TOS7 ，所以會使用這個  [[USB Initboot Image(TOS 7 UEFI 230MB)](https://download2.terra-master.com/USB-initboot-V2037-230MB.img)] ⬇️ 
-5. 再到官網上下載 TOS 7 安裝包（.ins 檔）官方稱為 TOS Installation Package (大約1GB左右)。你可以到官網 https://support.terra-master.com/download 找到相關文件。又或者直接點以下連結下載到你的電腦 [text](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1169_1669_2608181551.ins) ⬇️ (V 7.0.1169)
+5. 再到官網上下載 TOS 7 安裝包（.ins 檔）官方稱為 TOS Installation Package (大約1GB左右)。你可以到官網 https://support.terra-master.com/download 找到相關文件。又或者直接點以下連結下載到你的電腦 [TOS Installation Package v 7.0.1169](https://download3.terra-master.com/TOS%20packages/TOS%20installation%20packages/7.0/x.64/TOS_X642.0_7.0.1169_1669_2608181551.ins) ⬇️ (V 7.0.1169)
 6. 再下載 TerraMaster Bootloader (Version 7.0.036) [[https://download3.terra-master.com/TOS packages/Bootloader/x86_7.0/x86_bootloader_V7.0.036.img](https://download3.terra-master.com/TOS packages/Bootloader/x86_7.0/x86_bootloader_V7.0.036.img)] ⬇️。這佪請留意版本。因為我安裝的是 TOS7 所以是相應的版本。如果你是安裝TOS 6 的話請用 6.0的版本。又或可以在初始化時網上下載。
 7. 準備鏡像寫入工具：如 Rufus、BalenaEtcher 或 Win32DiskImager。  這些工具很易找到，我就不提供下載連接了。
 
