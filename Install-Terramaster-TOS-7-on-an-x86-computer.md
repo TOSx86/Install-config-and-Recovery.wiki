@@ -1,1 +1,1 @@
-A. Preparing for installation
+# A. Preparing for installation
