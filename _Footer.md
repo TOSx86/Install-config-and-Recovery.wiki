@@ -3,5 +3,5 @@
 
 If you find my information useful, you can give me a small tip as encouragement.
 
-[TIPS](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/README.md)
+[TIP](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/README.md)
 --------------------
