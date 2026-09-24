@@ -156,6 +156,10 @@ Step 2 : 把上面的U盤 插入自組電腦
 
 ![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/Shutdown_2.png)
 
+之前安裝時所輸入的電郵帳號可以在桌面按滑鼠右鍵的 “user setting” 中設定，語言選項也可以在這裡設定。
+
+![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/sct_53.png)
+
 # C. 備份系統盤 (可選項)
 
 這裡簡單介紹一吓，安裝完TOS7 的硬碟會是怎樣的。
