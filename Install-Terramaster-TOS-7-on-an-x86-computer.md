@@ -97,7 +97,7 @@ Because this file is quite large (over 1 GB), it is recommended to download it b
 
 ![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/instat_36.png)
 
-It doesn't matter if the version is different from mine, as long as it's TOS 7, it should be fine.
+It doesn't matter if the version is different from mine, as long as it's TOS 7, it should be fine.You can find out which versions are successful [here](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/Tested%20Version.md).
 
 ![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/insta_37.png)
 
