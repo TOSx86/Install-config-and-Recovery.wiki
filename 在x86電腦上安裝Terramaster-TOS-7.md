@@ -97,6 +97,7 @@ Step 2 : 把上面的U盤 插入自組電腦
 ![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/instat_36.png)
 
 版本跟我不一樣的也沒關係，只要是 TOS 7 的就應該沒問題的。
+那些版本能成功可以查看[這裡](https://github.com/TOSx86/Install-config-and-Recovery/blob/main/Tested%20Version.md)
 
 ![](https://raw.githubusercontent.com/TOSx86/Install-config-and-Recovery/refs/heads/main/screenshots/insta_37.png)
 
