@@ -7,5 +7,5 @@
 
 # B. Docker 部處及設定
 ## 1. Cloudreve
-### 繁體中文教程
+### [繁體中文教程](https://github.com/TOSx86/Install-config-and-Recovery/wiki/Cloudreve-%E5%AE%89%E8%A3%9D%E6%95%99%E7%A8%8B-(%E7%B9%81%E9%AB%94))
 ### 簡體中文教程
