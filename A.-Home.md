@@ -9,3 +9,5 @@
 [Read](https://github.com/TOSx86/Install-config-and-Recovery/wiki/Install-Terramaster-TOS-7-on-an-x86-computer)
 
 ## # 简体中文安装教程
+
+GG
