@@ -5,7 +5,7 @@
 
 ## [简体中文安装教程](https://github.com/TOSx86/Install-config-and-Recovery/wiki/B.-%E5%9C%A8x86%E7%94%B5%E8%84%91%E4%B8%8A%E5%AE%89%E8%A3%85Terramaster-TOS-7)
 
-# B. TOS 疑難排解 (troubleshoot)
+# B. TOS 7 troubleshoot 
 
 # C. Docker 部處及設定
 ## 1. Cloudreve
